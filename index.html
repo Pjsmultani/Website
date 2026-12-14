@@ -306,6 +306,7 @@ footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.06);padding
       </div>
     </li>
     <li><a onclick="navigate('claims')">Claims</a></li>
+    <li><a onclick="navigate('grievance')">Grievance</a></li>
     <li><a onclick="navigate('contact')">Contact</a></li>
   </ul>
   <button class="hamburger" onclick="toggleMobile()" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -323,6 +324,7 @@ footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.06);padding
   <a onclick="navigate('travel-insurance');toggleMobile()">Travel Insurance</a>
   <a onclick="navigate('home-insurance');toggleMobile()">Home Insurance</a>
   <a onclick="navigate('claims');toggleMobile()">Claims</a>
+  <a onclick="navigate('grievance');toggleMobile()">Grievance</a>
   <a onclick="navigate('contact');toggleMobile()">Contact</a>
 </div>
 
@@ -447,6 +449,39 @@ footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.06);padding
   </div></div>
 </div>
 
+<!-- ══════ GRIEVANCE REDRESSAL ══════ -->
+<div class="page-view" id="page-grievance">
+  <div class="page-header"><div class="container">
+    <div class="page-breadcrumb"><a onclick="navigate('home')">Home</a><span>›</span><span class="current">Grievance Redressal</span></div>
+    <h1>Grievance <em>Redressal</em></h1>
+    <p>A transparent, fair and efficient process for resolving your concerns.</p>
+  </div></div>
+  <div class="container"><div class="pd-grid" style="padding:80px 0">
+    <div class="pd-content">
+      <h2>Our Commitment</h2>
+      <p>At FaithQuest Insurance Services Pvt. Ltd., we are committed to providing transparent, fair and efficient insurance services to our customers. Customer satisfaction and protection of policyholders' interests are our priority.</p>
+      <p>If you have any grievance or are dissatisfied with any aspect of our services, you may register your complaint through the following process.</p>
+      <h2>How to Register a Complaint with FaithQuest</h2>
+      <p>Customers can submit their complaints through any of the following channels:</p>
+      <ul>
+        <li><strong>Email:</strong> grievance.insurance@faithquest.in</li>
+        <li><strong>Phone:</strong> +91 70879 67349</li>
+        <li><strong>Written Complaint:</strong> Send your complaint to our registered office address.</li>
+      </ul>
+      <h2>Information to Include</h2>
+      <p>Please include the following information while submitting your complaint:</p>
+      <ul>
+        <li>Name of the policyholder/proposer.</li>
+        <li>Policy number, if applicable.</li>
+        <li>Name of the insurance company.</li>
+        <li>Contact number and email address.</li>
+        <li>Details of the grievance.</li>
+        <li>Relevant supporting documents, if any.</li>
+      </ul>
+    </div>
+  </div></div>
+</div>
+
 <!-- ══════ CLAIMS ══════ -->
 <div class="page-view" id="page-claims">
   <div class="page-header"><div class="container">
@@ -497,6 +532,7 @@ footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.06);padding
       </ul></div>
       <div class="footer-col"><h4>Support</h4><ul>
         <li><a onclick="navigate('claims')">Claims Assistance</a></li>
+        <li><a onclick="navigate('grievance')">Grievance Redressal</a></li>
         <li><a onclick="navigate('claims')">FAQs</a></li>
       </ul></div>
     </div>
@@ -554,7 +590,7 @@ function navigate(page){
     const el=document.getElementById('page-'+page);
     if(el)el.classList.add('active');
     else document.getElementById('page-home').classList.add('active');
-    const t={home:'Faithquest — IRDAI Licensed Corporate Agency',about:'About Us — Faithquest',contact:'Contact — Faithquest',claims:'Claims Assistance — Faithquest'};
+    const t={home:'Faithquest — IRDAI Licensed Corporate Agency',about:'About Us — Faithquest',contact:'Contact — Faithquest',claims:'Claims Assistance — Faithquest',grievance:'Grievance Redressal — Faithquest'};
     document.title=t[page]||'Faithquest';
   }
   setTimeout(initReveals,100);
@@ -646,3 +682,4 @@ initReveals();
 </script>
 </body>
 </html>
+
